@@ -1,0 +1,47 @@
+[
+  {
+    "id": "SV001",
+    "name": "Nguyen Van An",
+    "math": 8.5,
+    "physics": 7.0,
+    "chemistry": 9.0,
+    "avg": 8.17,
+    "rank": "Giỏi"
+  },
+  {
+    "id": "SV002",
+    "name": "Tran Thi Binh",
+    "math": 6.5,
+    "physics": 7.5,
+    "chemistry": 6.0,
+    "avg": 6.67,
+    "rank": "Khá"
+  },
+  {
+    "id": "SV003",
+    "name": "Le Minh Cuong",
+    "math": 4.0,
+    "physics": 5.0,
+    "chemistry": 4.5,
+    "avg": 4.5,
+    "rank": "Yếu"
+  },
+  {
+    "id": "SV004",
+    "name": "Pham Thi Dung",
+    "math": 5.5,
+    "physics": 6.0,
+    "chemistry": 5.0,
+    "avg": 5.5,
+    "rank": "Trung Bình"
+  },
+  {
+    "id": "SV005",
+    "name": "Hoang Van Em",
+    "math": 9.0,
+    "physics": 8.5,
+    "chemistry": 9.5,
+    "avg": 9.0,
+    "rank": "Giỏi"
+  }
+]
